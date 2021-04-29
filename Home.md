@@ -1,0 +1,2 @@
+Welcome to the llama wiki!
+![Llama1](https://images.squarespace-cdn.com/content/v1/606bde71df88305457a0bd69/caae6a73-4f51-4d99-bb10-084f5fbf0fff/ke17ZwdGBToddI8pDm48kJuI8p5FQJ1Eq-llLbNfaL4UqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcVwiMXy0_LgceVXG1CKh67v8u1s0pBIJf9445W-KB9EEl1zKMAtdN8yEjqLo53gl0/1.jpg?format=1000w)
